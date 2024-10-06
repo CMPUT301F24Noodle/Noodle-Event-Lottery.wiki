@@ -5,4 +5,4 @@ CCID / Github Username\
   xsalm xaviersalm \
   amakkar weolins\
   shinmin dltlsals2000\
-  nranjan Nishchay412\
+  nranjan Nishchay412
