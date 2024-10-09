@@ -6,3 +6,6 @@ https://docs.google.com/document/d/1TxUTO3O6bfLxBYngFXEWOPvpD7OeFW5uoT2LDyeBK1g/
 
 Draw.io UML diagram\
   https://drive.google.com/file/d/1SG8_WrcLEpcfVpWT6RLwkLgbMXwwwb5D/view?usp=sharing
+
+Draw.io for CRC diagram\
+https://drive.google.com/file/d/11anbmN_O43or-EValRy-qA5Njd_ljzlT/view
