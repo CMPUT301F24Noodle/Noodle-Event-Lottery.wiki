@@ -10,4 +10,4 @@ The ID is given so the full story can be found on the project description, while
 
 | **ID** | **Desired Feature**       | **Story Points** | **Risk Level** |
 |--------|---------------------------|------------------|----------------|
-| US.00.00.00   | Product Backlog Display  | 0              | Low          |
+| US.00.00.00   | Product Backlog Display  | -1              | None          |
