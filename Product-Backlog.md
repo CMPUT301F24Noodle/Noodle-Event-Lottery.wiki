@@ -6,7 +6,7 @@ Story Points use Fibonacci values to more clearly represent the difference betwe
 
 Below is a potential way of representing each story without the full list. 
 
-The ID is given so the full story can be found on the project description, while the desired feature describes what the story wants in only a few words.
+
 
 | **ID** | **Story**       | **Risk Level** | **Story Points** | **Requirements**|
 |--------|---------------------------|------------------|----------------|-----------------|
