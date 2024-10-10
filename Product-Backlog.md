@@ -8,6 +8,6 @@ Below is a potential way of representing each story without the full list.
 
 The ID is given so the full story can be found on the project description, while the desired feature describes what the story wants in only a few words.
 
-| **ID** | **Desired Feature**       | **Story Points** | **Risk Level** |
-|--------|---------------------------|------------------|----------------|
-| US.00.00.00   | Product Backlog Display  | -1              | None          |
+| **ID** | **Story**       | **Risk Level** | **Story Points** | **Requirements**|
+|--------|---------------------------|------------------|----------------|-----------------|
+| US.00.00.00   | Example Story  | None              | -1      | None|
