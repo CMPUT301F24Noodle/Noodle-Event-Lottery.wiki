@@ -7,9 +7,9 @@ Story Points use Fibonacci values to more clearly represent the difference betwe
 Below is a potential way of representing each story without the full list. 
 
 
-
-| **ID**         | **Story**                                                                                             | **Risk Level** | **Story Points** | **Requirements** |
-|----------------|------------------------------------------------------------------------------------------------------|----------------|------------------|------------------|
+### User Stories
+| **ID**         | **Story**                                | **Risk Level** | **Story Points** | **Requirements** |
+|----------------|---------------------------------------------------------------|----------------|------------------|------------------|
 | US.01.01.01    | As an entrant, I want to join the waiting list for a specific event                                   |                |                  |                  |
 | US.01.01.02    | As an entrant, I want to leave the waiting list for a specific event                                  |                |                  |                  |
 | US.01.02.01    | As an entrant, I want to provide my personal information such as name, email and optional phone number in the app |                |                  |                  |
@@ -26,6 +26,13 @@ Below is a potential way of representing each story without the full list.
 | US.01.06.01    | As an entrant, I want to view event details within the app by scanning the promotional QR code         |                |                  |                  |
 | US.01.06.02    | As an entrant, I want to be able to sign up for an event by scanning the QR code                       |                |                  |                  |
 | US.01.07.01    | As an entrant, I want to be identified by my device, so that I don't have to use a username and password |                |                  |                  |
+
+
+
+
+### Organizer Stories
+| **ID**         | **Story**                                | **Risk Level** | **Story Points** | **Requirements** |
+|----------------|---------------------------------------------------------------|----------------|------------------|------------------|
 | US.02.01.01    | As an organizer, I want to create a new event and generate a unique promotional QR code that links to the event description and event poster in the app |                |                  |                  |
 | US.02.01.02    | As an organizer, I want to store hash data of the generated QR code in my database                     |                |                  |                  |
 | US.02.01.03    | As an organizer, I want to create and manage my facility profile                                       |                |                  |                  |
@@ -44,6 +51,12 @@ Below is a potential way of representing each story without the full list.
 | US.02.07.01    | As an organizer, I want to send notifications to all entrants on the waiting list                     |                |                  |                  |
 | US.02.07.02    | As an organizer, I want to send notifications to all selected entrants                                |                |                  |                  |
 | US.02.07.03    | As an organizer, I want to send a notification to all cancelled entrants                              |                |                  |                  |
+
+
+
+### Admin Stories
+| **ID**         | **Story**                                | **Risk Level** | **Story Points** | **Requirements** |
+|----------------|---------------------------------------------------------------|----------------|------------------|------------------|
 | US.03.01.01    | As an administrator, I want to be able to remove events                                               |                |                  |                  |
 | US.03.02.01    | As an administrator, I want to be able to remove profiles                                             |                |                  |                  |
 | US.03.03.01    | As an administrator, I want to be able to remove images                                               |                |                  |                  |
