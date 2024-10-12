@@ -32,9 +32,7 @@ Below is a potential way of representing each story without the full list.
 |----------------|---------------------------------------------------------------|----------------|------------------|------------------|
 | US.02.01.01    | As an organizer, I want to create a new event and generate a unique promotional QR code that links to the event description and event poster in the app | High           | 21               |                  |
 | US.02.01.02    | As an organizer, I want to store hash data of the generated QR code in my database                     | High           | 21               |                  |
-
 | US.02.01.03    | US 02.01.03 As an organizer, I want to create and manage my facility profile.                        | High           | 13               |                  |
-
 | US.02.02.01    | As an organizer, I want to view the list of entrants who joined my event waiting list                  | Medium         | 8                |                  |
 | US.02.02.02    | As an organizer, I want to see on a map where entrants joined my event waiting list from               | Low            | 34               |                  |
 | US.02.03.01    | As an organizer, I want to OPTIONALLY limit the number of entrants who can join my waiting list        | Low            | 3                |                  |
