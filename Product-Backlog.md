@@ -61,5 +61,5 @@ Below is a potential way of representing each story without the full list.
 | US.03.04.01    | As an administrator, I want to be able to browse events                                               | Low            | 1                |                  |
 | US.03.05.01    | As an administrator, I want to be able to browse profiles                                             | Low            | 1                |                  |
 | US.03.06.01    | As an administrator, I want to be able to browse images                                               | Low            | 1                |                  |
-| US.03.07.01    | As an administrator, I want to remove facilities that violate app policy                              | Medium         | 8                |                  |
+| US.03.07.01    | As an administrator, I want to remove facilities that violate app policy                              | Medium         | 21                |                  |
 
