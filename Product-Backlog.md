@@ -24,8 +24,8 @@ Below is a potential way of representing each story without the full list.
 | US.01.05.02    | As an entrant, I want to be able to accept the invitation to register/sign up when chosen to participate in an event | High           | 3                |  yes                |
 | US.01.05.03    | As an entrant, I want to be able to decline an invitation when chosen to participate in an event       | High           | 3                |             yes     |
 | US.01.06.01    | As an entrant, I want to view event details within the app by scanning the promotional QR code         | Medium         | 21               |          yes        |
-| US.01.06.02    | As an entrant, I want to be able to sign up for an event by scanning the QR code                       | Medium         | 21               | yes|
-| US.01.07.01    | As an entrant, I want to be identified by my device, so that I don't have to use a username and password | High           | 34               |     yes             |
+| US.01.06.02    | As an entrant, I want to be able to sign up for an event by scanning the QR code                       | High         | 21               | yes|
+| US.01.07.01    | As an entrant, I want to be identified by my device, so that I don't have to use a username and password | High           | 34               |     yes/maybe?             |
 | US.01.08.01    | US 01.08.01 As an entrant, I want to be warned before joining a waiting list that requires geolocation. | Low           | 5               |                  |
 
 
