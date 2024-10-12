@@ -37,6 +37,7 @@ Below is a potential way of representing each story without the full list.
 | US.02.01.03    | US 02.01.03 As an organizer, I want to create and manage my facility profile.                        | High           | 13               |                  |
 | US.02.02.01    | As an organizer, I want to view the list of entrants who joined my event waiting list                  | Medium         | 8                |                  |
 | US.02.02.02    | As an organizer, I want to see on a map where entrants joined my event waiting list from               | Low            | 34               |                  |
+| US.02.02.03    | As an organizer I want to enable or disable the geolocation requirement for my event.                 | Low            | 3               |                  |
 | US.02.03.01    | As an organizer, I want to OPTIONALLY limit the number of entrants who can join my waiting list        | Low            | 3                |                  |
 | US.02.04.01    | As an organizer, I want to upload an event poster to provide visual information to entrants            | Medium         | 5                |                  |
 | US.02.04.02    | As an organizer, I want to update an event poster to provide visual information to entrants            | Medium         | 5                |                  |
