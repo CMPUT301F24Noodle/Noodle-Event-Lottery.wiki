@@ -16,7 +16,7 @@ Below is a potential way of representing each story without the full list.
 | US.01.02.02    | As an entrant, I want to update information such as name, email and contact information on my profile  | Low            | 2                |               yes   |
 | US.01.03.01    | As an entrant, I want to upload a profile picture for a more personalized experience                   | Low            | 5                |                  |
 | US.01.03.02    | As an entrant, I want to remove profile picture if need be                                             | Low            | 5                |                  |
-| US.01.03.03    | As an entrant, I want my profile picture to be deterministically generated from my profile name if I haven't uploaded a profile image yet | Low            | 21               |                  |
+| US.01.03.03    | As an entrant, I want my profile picture to be deterministically generated from my profile name if I haven't uploaded a profile image yet | Low            | 21 (image generation)              |                  |
 | US.01.04.01    | As an entrant, I want to receive notification when chosen from the waiting list (when I "win" the lottery) | Low            | 5                |        yes          |
 | US.01.04.02    | As an entrant, I want to receive notification if not chosen on the app (when I "lose" the lottery)     | Low            | 5                |          yes        |
 | US.01.04.03    | As an entrant, I want to opt out of receiving notifications from organizers and admin                 | Low            | 1                |                  |
@@ -65,5 +65,5 @@ Below is a potential way of representing each story without the full list.
 | US.03.04.01    | As an administrator, I want to be able to browse events                                               | Low            | 1                |                  |
 | US.03.05.01    | As an administrator, I want to be able to browse profiles                                             | Low            | 1                |                  |
 | US.03.06.01    | As an administrator, I want to be able to browse images                                               | Low            | 1                |                  |
-| US.03.07.01    | As an administrator, I want to remove facilities that violate app policy                              | Medium         | 21                |                  |
+| US.03.07.01    | As an administrator, I want to remove facilities that violate app policy                              | Medium         | 21 (there's just a lot to also delete/change, like existing events, organizer for that facility, qr code in database, etc...)               |                  |
 
