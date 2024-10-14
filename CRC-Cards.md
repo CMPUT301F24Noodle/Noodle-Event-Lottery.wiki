@@ -5,84 +5,129 @@
 | --- | --- |
 | - Run the app <br> - access Firebase to get user profile <br> - Have listeners for all interactive fragments | - Almost all classes with collaborate directly or indirectly with MainActivity, either by a listener, an arrayadapter, or a view update <br> - Firebase Firestore database|
 
-### EntrantScannedEventFragment
+# Profile Classes
+### MyProfileActivity
 | Responsibilities | Collaborators |
 | --- | --- |
-| - Displays the event information and poster when a user scans an event QR code <br> - Gives entrant the option to enter the lottery for the event | - Event <br> - Firebase Firestore database|
+| - Display the users current profile information, and profile picture <br> - Provide option to edit or delete profile <br> Send updated information to ProfileController | - CreateProfileFragment <br> - EditProfileFragment <br> - UserProfile <br> - ProfileController |
 
-
-# Profile Classes
 ### UserProfile
 | Responsibilities | Collaborators |
 | --- | --- |
-| - Keep the users profile information, such as name, email, phone number and address <br> - Keep what app permissions the user has <br> | - UserProfile <br> - CreateProfileFragment <br> | 
-
+| - Keep the users profile information, such as name, email, phone number and address <br> - Keep what app permissions the user has <br> |  | 
 
 ### CreateProfileFragment
 | Responsibilities | Collaborators |
 | --- | --- |
-|- Constructs and displays the dialog that prompts user to fill out profile info on first use <br> - Create a new instance of the UserProfile class | - UserProfile class <br> - Firebase Firestore Database |
+|- Constructs and displays the dialog that prompts user to fill out profile info on first use <br> - Recieves input for creating profile <br> - Validates inputs for creating profile | - UserProfile <br> - ProfileDB <br> - ProfileController|
 
 ### EditProfileFragment
 | Responsibilities | Collaborators |
 | --- | --- |
-| - Constructs and displays the dialog that appears when the user wants to edit their profile information <br> - Take in the users input, validate it, and updates their profile information <br> - Displays option for a user to delete their profile | - UserProfile <br> - Firebase Firestore Database |
+| - Constructs and displays the dialog that appears when the user wants to edit their profile information <br> - Recieves input for editing profile <br> - Validates inputs for editing profile <br> - Displays option for a user to delete their profile | - UserProfile <br> - ProfileDB <br> - ProfileController |
 
-
-# Organizers Event Creation Class
-### Facility
+### ProfileController
 | Responsibilities | Collaborators |
 | --- | --- |
-| - Keeps the user that is the owner of the Facility <br> - Keeps the name and address of the facility <br> - Keeps a list of Events hosted at that facility | - FacilityListAdapter <br> - Event <br> Firebase Firestore Database|
+|  | - updates ProfileDB to reflect changes every time user updates their profile information
 
-### CreateFacilityFragment
+## Profile Database
+### ProfileDB
 | Responsibilities | Collaborators |
 | --- | --- |
-| - Constructs and displays the dialog for a user to create a Facility <br> - Validates that new facility is a unique Facility <br> - Grants the user organizer privileges once they create a facility | - Facility <br> - Firebase Firestore Database|
+| - Adds an a profile to Firebase Firestore database <br> - Edit/Delete the profile in Firebase Firestore database <br> - Get profile data from Firebase Firestore database <br> | - ProfileDBConnector <br> - User Profile <br> - ProfileController |
 
-### Event
+### ProfileDBConnector
 | Responsibilities | Collaborators |
 | --- | --- |
-| - Keeps all Event information, including poster, Facility, Organizer, list of Entrants, lottery start and end dates, geolocation preference, and more <br> - Ends the lottery after set date, selects winners, notifies winners, notifies losers <br> - Picks a new winner if a user declines invitation | -  UserProfile Organizer <br> - UserProfile Entrants <br> - Facility <br> - Firebase Firestore Database |
+| - Connects to the Firebase Firestone Database | - ProfileDB |
 
-### CreateEventFragment
+
+
+
+
+# Organizer Classes
+### MyOrganizedEventsActivity
 | Responsibilities | Collaborators |
 | --- | --- |
-| - Constructs and displays the dialog to enter Event information <br> - Validate user input (including facility and user permissions) and create a new instance of the Event class, and adds it to the database <br> - Creates a QR code for the event | - Event <br> - UserProfile <br> - Facility <br> - Firebase Firestore Database |
+| - Display list of all events the current user has organized <br> - All events are selectable so the organzier can view the waiting list or attendee list - Allow the organizer to create a new Event, or edit an Event <br> - Send updated information to EventOrgController | - AttendeeListArrayAdapter <br> - WaitingListArrayAdapter <br> - MyOrganizedEventsListArrayAdapter <br> Event <br> - EditEventFragment <br> - CreateEventFragment <br> - EventOrgController |
 
-### EditEventFragment
+## Organized Events Database
+### EventOrgDB
 | Responsibilities | Collaborators |
 | --- | --- |
-| - Constructs and displays the dialog to edit event information <br> - Validate user input and update the Event object <br> - Provides option for user to delete their event, and can carry out that deletion | - Event <br> - MyEventListArrayAdapter <br> - EventListArrayAdapter <br> - Firebase Firestore Database |
+| - Adds an Event to Firebase Firestore database <br> - Edit/Delete the Event in Firebase Firestore database <br> - adds/removes an entrant to the list of entrants of the Event in database <br> - Get Event data from Firebase Firestore database <br> | - EventOrgDBConnector <br> - Event <br> - User Profile <br> - EventOrgController |
 
-
-# Organizer Event Listing Classes
-### MyOrganizedEventsFragment
+### EventOrgDBConnector
 | Responsibilities | Collaborators |
 | --- | --- |
-| - Display list of all events the current user has organized <br> - All events are selectable so the organzier can view the waiting list or attendee list | - AttendeeListArrayAdapter <br> - WaitingListArrayAdapter <br> - MyOrganizedEventsListArrayAdapter |
+| - Connects to the Firebase Firestone Database | - EventOrgDB |
 
+## Organized Event Array Adapters
 ### MyOrganizedEventsListArrayAdapter
 | Responsibilities | Collaborators |
 | --- | --- |
-| - Adapter for the list of all events the current user has organized <br> | - MyOrganizedEventsFragment|
+| - Adapter for the list of all events the current user has organized <br> | - MyOrganizedEventsActivity|
 
 ### WaitingListArrayAdapter
 | Responsibilities | Collaborators |
 | --- | --- |
-| - Adapter for the list of all entrants for a single Event <br> | - MyOrganizedEventsFragment <br> |
+| - Adapter for the list of all entrants for a single Event <br> | - MyOrganizedEventsActivity <br> |
 
 ### AttendeeListArrayAdapter
 | Responsibilities | Collaborators |
 | --- | --- |
-| - Adapter for the list of chosen entrants for a single Event <br> - Display whether the attendee has accepted their invitation or not | - MyOrganizedEventsFragment <br> |
+| - Adapter for the list of chosen entrants for a single Event <br> - Display whether the attendee has accepted their invitation or not | - MyOrganizedEventsActivity <br> |
 
-
-# Entrant Event Listing Classes
-### MyEnteredEventsFragment
+## Facilities
+### Facility
 | Responsibilities | Collaborators |
 | --- | --- |
-| - Display the list of all events the current user has entered a lottery for <br> - Display entry/invite status for each event <br> - Each event is selectable so the user could unjoin the lottery if they want | - MainActivity <br> - MyEnteredEventsListArrayAdapter |
+| - Keeps the user that is the owner of the Facility <br> - Keeps the name and address of the facility <br> - Keeps a list of Events hosted at that facility | - UserProfile <br> - Event|
+
+### CreateFacilityFragment
+| Responsibilities | Collaborators |
+| --- | --- |
+| - Constructs and displays the dialog for a user to create a Facility <br> - Validates that new facility is a unique Facility <br> - Grants the user organizer privileges once they create a facility | - Facility <br> - EventOrgDB <br> -EventOrgController |
+
+## Event Creation and Edit
+### CreateEventFragment
+| Responsibilities | Collaborators |
+| --- | --- |
+| - Constructs and displays the dialog to enter Event information <br> - Validate user input (including facility and user permissions) and create a new instance of the Event class, and adds it to the database <br> - Creates a QR code for the event | - Event <br> - UserProfile <br> - Facility <br> - EventOrgDB <br> -EventOrgController |
+
+### EditEventFragment
+| Responsibilities | Collaborators |
+| --- | --- |
+| - Constructs and displays the dialog to edit event information <br> - Validate user input and update the Event object <br> - Provides option for user to delete their event, and can carry out that deletion | - Event <br> - MyEventListArrayAdapter <br> - EventListArrayAdapter <br> - EventOrgDB <br> -EventOrgController|
+
+### EventOrgController
+| Responsibilities | Collaborators |
+| --- | --- |
+| - Adds/Deletes Event from the creator's EventList when they create or delete an Event <br> - Ends the lottery after set date, selects winners, notifies winners, notifies losers <br> - Picks a new winner if a user declines invitation <br> - updates EventOrgDB and MyOrganizedEventsActivity to reflect changes everytime a change is made | - Event <br> - EventOrgDB <br> - UserProfile <br> - MyOrganizedEventsActivity |
+
+### Event
+| Responsibilities | Collaborators |
+| --- | --- |
+| - Keeps all Event information, including poster, Facility, Organizer, list of Entrants, lottery start and end dates, geolocation preference, and more <br> | -  UserProfile Organizer <br> - UserProfile Entrants <br> - Facility <br> - EventOrgDB|
+
+
+
+# Entrant Classes
+### MyEnteredEventsActivity
+| Responsibilities | Collaborators |
+| --- | --- |
+| - Display the list of all events the current user has entered a lottery for <br> - Display entry/invite status for each event <br> - Allow user to unjoin an event if they want <br> - provide button for user to scan a QR code | - MyEnteredEventsListArrayAdapter |
+
+### EventEnteredController
+| Responsibilities | Collaborators |
+| --- | --- |
+| - Adds/Deletes Event from the entrants EventList when they join or unjoin an event's lottery <br> - updates EventOrgDB and MyEnteredEventsActivity to reflect changes every time a change is made | - Event <br> - EventOrgDB <br> - UserProfile <br> - MyOrganizedEventsActivity |
+
+### EntrantScannedEventFragment
+| Responsibilities | Collaborators |
+| --- | --- |
+| - Displays the event information and poster when a user scans an event QR code <br> - Gives entrant the option to enter the lottery for the event | - Event <br> - MyEnteredEventsActivity <br> - EventOrgDB|
 
 ### MyEnteredEventsListArrayAdapter
 | Responsibilities | Collaborators |
