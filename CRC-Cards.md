@@ -1,10 +1,3 @@
-
-
-### MainActivity
-| Responsibilities | Collaborators |
-| --- | --- |
-| - Run the app <br> - access Firebase to get user profile <br> - Have listeners for all interactive fragments | - Almost all classes with collaborate directly or indirectly with MainActivity, either by a listener, an arrayadapter, or a view update <br> - Firebase Firestore database|
-
 # Profile Classes
 ### MyProfileActivity
 | Responsibilities | Collaborators |
@@ -19,12 +12,12 @@
 ### CreateProfileFragment
 | Responsibilities | Collaborators |
 | --- | --- |
-|- Constructs and displays the dialog that prompts user to fill out profile info on first use <br> - Recieves input for creating profile <br> - Validates inputs for creating profile | - UserProfile <br> - ProfileDB <br> - ProfileController|
+|- Constructs and displays the dialog that prompts user to fill out profile info on first use <br> - Recieves input for creating profile <br> - Validates inputs for creating profile <br> Sends updated profile information to ProfileController | - UserProfile <br> - ProfileDB <br> - ProfileController|
 
 ### EditProfileFragment
 | Responsibilities | Collaborators |
 | --- | --- |
-| - Constructs and displays the dialog that appears when the user wants to edit their profile information <br> - Recieves input for editing profile <br> - Validates inputs for editing profile <br> - Displays option for a user to delete their profile | - UserProfile <br> - ProfileDB <br> - ProfileController |
+| - Constructs and displays the dialog that appears when the user wants to edit their profile information <br> - Recieves input for editing profile <br> - Validates inputs for editing profile <br> - Displays option for a user to delete their profile <br> Sends new profile information to ProfileController | - UserProfile <br> - ProfileDB <br> - ProfileController |
 
 ### ProfileController
 | Responsibilities | Collaborators |
@@ -88,18 +81,18 @@
 ### CreateFacilityFragment
 | Responsibilities | Collaborators |
 | --- | --- |
-| - Constructs and displays the dialog for a user to create a Facility <br> - Validates that new facility is a unique Facility <br> - Grants the user organizer privileges once they create a facility | - Facility <br> - EventOrgDB <br> -EventOrgController |
+| - Constructs and displays the dialog for a user to create a Facility <br> - Validates that new facility is a unique Facility <br> - Grants the user organizer privileges once they create a facility <br> Sends new facility information to EventOrgController | - Facility <br> - EventOrgDB <br> -EventOrgController |
 
 ## Event Creation and Edit
 ### CreateEventFragment
 | Responsibilities | Collaborators |
 | --- | --- |
-| - Constructs and displays the dialog to enter Event information <br> - Validate user input (including facility and user permissions) and create a new instance of the Event class, and adds it to the database <br> - Creates a QR code for the event | - Event <br> - UserProfile <br> - Facility <br> - EventOrgDB <br> -EventOrgController |
+| - Constructs and displays the dialog to enter Event information <br> - Validate user input (including facility and user permissions) and create a new instance of the Event class <br> - Sends new event information to EventOrgController <br> - Creates a QR code for the event | - Event <br> - UserProfile <br> - Facility <br> - EventOrgDB <br> -EventOrgController |
 
 ### EditEventFragment
 | Responsibilities | Collaborators |
 | --- | --- |
-| - Constructs and displays the dialog to edit event information <br> - Validate user input and update the Event object <br> - Provides option for user to delete their event, and can carry out that deletion | - Event <br> - MyEventListArrayAdapter <br> - EventListArrayAdapter <br> - EventOrgDB <br> -EventOrgController|
+| - Constructs and displays the dialog to edit event information <br> - Validate user input and update the Event object <br> - Provides option for user to delete their event, and can carry out that deletion <br> - Sends updated event information to EventOrgController| - Event <br> - MyEventListArrayAdapter <br> - EventListArrayAdapter <br> - EventOrgDB <br> -EventOrgController|
 
 ### EventOrgController
 | Responsibilities | Collaborators |
@@ -141,7 +134,8 @@
 | --- | --- |
 | - Knows content of message, its recipient and sender | - SendNotificationFragment <br> - UserProfile <br> - Firebase Firestore Database |
 
-### MyNotificationsFragment
+
+### MyNotificationsActivity
 | Responsibilities | Collaborators |
 | --- | --- |
 | - Display the current users list of notifications | - MyNotificationsArrayAdapter <br> - Notification|
@@ -149,12 +143,17 @@
 ### SendNotificationFragment
 | Responsibilities | Collaborators |
 | --- | --- |
-| - Constructs the dialog that appears when an organizer wants to send to entrant(s) <br> - Take in the users input of a string message, and entrant(s) they select <br> - Creates Notification object |- UserProfile <br> |
+| - Constructs the dialog that appears when an organizer wants to send to entrant(s) <br> - Take in the users input of a string message, and entrant(s) they select <br> - Creates Notification object <br> - sends new notification information to MyNotificationsController |- UserProfile <br> - Notification <br> |
 
 ### MyNotificationsArrayAdapter
 | Responsibilities | Collaborators |
 | --- | --- |
 | - Adapter for the list of notifications a user has received | - Notification|
+
+### MyNotificationsController
+| Responsibilities | Collaborators |
+| --- | --- |
+| - Adds notification to the recipient's list of notifications, and updates NotifDB and MyNotificationsActivity to reflect changes | - UserProfile <br> - Notification <br> - NotifDB |
 
 
 # Admin Privilege Classes
