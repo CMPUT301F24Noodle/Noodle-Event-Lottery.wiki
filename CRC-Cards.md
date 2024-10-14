@@ -22,7 +22,7 @@
 ### ProfileController
 | Responsibilities | Collaborators |
 | --- | --- |
-|  | - updates ProfileDB to reflect changes every time user updates their profile information
+| - updates ProfileDB to reflect changes every time user updates their profile information| - ProfileDB <br> UserProfile <br> - EditProfileFragment <br> CreateProfileFragment <br> - MyProfileActivity |
 
 ## Profile Database
 ### ProfileDB
@@ -97,12 +97,12 @@
 ### EventOrgController
 | Responsibilities | Collaborators |
 | --- | --- |
-| - Adds/Deletes Event from the creator's EventList when they create or delete an Event <br> - Ends the lottery after set date, selects winners, notifies winners, notifies losers <br> - Picks a new winner if a user declines invitation <br> - updates EventOrgDB and MyOrganizedEventsActivity to reflect changes everytime a change is made | - Event <br> - EventOrgDB <br> - UserProfile <br> - MyOrganizedEventsActivity |
+| - Adds/Deletes Event from the creator's EventList when they create or delete an Event <br> - Ends the lottery after set date, selects winners, notifies winners, notifies losers <br> - Picks a new winner if a user declines invitation <br> - updates EventOrgDB and MyOrganizedEventsActivity to reflect changes everytime a change is made | - Event <br> - EventOrgDB <br> - UserProfile <br> - MyOrganizedEventsActivity <br> - EditEventFragment <br> - CreateEventFragment <br> - CreateFacilityFragment|
 
 ### Event
 | Responsibilities | Collaborators |
 | --- | --- |
-| - Keeps all Event information, including poster, Facility, Organizer, list of Entrants, lottery start and end dates, geolocation preference, and more <br> | -  UserProfile Organizer <br> - UserProfile Entrants <br> - Facility <br> - EventOrgDB|
+| - Keeps all Event information, including poster, Facility, Organizer, list of Entrants, lottery start and end dates, geolocation preference, and more <br> | -  UserProfile Organizer <br> - UserProfile Entrants <br> - Facility <br> |
 
 
 
@@ -157,10 +157,10 @@
 
 
 # Admin Privilege Classes
-### AdminFragment
+### AdminActivity
 | Responsibilities | Collaborators |
 | --- | --- |
-| - Page for admins to access all their admin-only lists and access to the objects of those lists delete, such as poster images, facilities, events or other users | - AllUsersArrayAdapter <br> - AllImagesArrayAdapter <br> -  FacilitiesArrayAdapter <br> - AllEventListArrayAdapter |
+| - Page for admins to access all their admin-only lists and access to the objects of those lists delete, such as poster images, facilities, events or other users <br> Send updated facilites or events to EventOrgController <br> - Send updated profiles to ProfileController| - AllUsersArrayAdapter <br> - AllImagesArrayAdapter <br> - FacilitiesArrayAdapter <br> - AllEventListArrayAdapter <br> - EventOrgDB <br> - EventOrgController <br> - ProfileController |
 
 ### AllUsersArrayAdapter
 | Responsibilities | Collaborators |
