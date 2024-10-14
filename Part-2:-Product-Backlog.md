@@ -46,7 +46,7 @@ Below is a potential way of representing each story without the full list.
 | US.02.05.03    | As an organizer, I want to be able to draw a replacement applicant from the pooling system when a previously selected applicant cancels or rejects the invitation | High           | 3                |  yes                |
 | US.02.06.01    | As an organizer, I want to view a list of all chosen entrants who are invited to apply                 | Medium            | 3                |       no           |
 | US.02.06.02    | As an organizer, I want to see a list of all the cancelled entrants                                    | Low            | 3                |         no         |
-| US.02.06.03    | As an organizer, I want to see a final list of entrants who enrolled for the event                     | Low           | 3                |      yes            |
+| US.02.06.03    | As an organizer, I want to see a final list of entrants who enrolled for the event                     | High           | 3                |      yes            |
 | US.02.06.04    | As an organizer, I want to cancel entrants that did not sign up for the event                          | Low            | 3                |         no         |
 | US.02.07.01    | As an organizer, I want to send notifications to all entrants on the waiting list                     | Low            | 5                |     no             |
 | US.02.07.02    | As an organizer, I want to send notifications to all selected entrants                                | Low            | 5                |          no        |
