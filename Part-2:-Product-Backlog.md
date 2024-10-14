@@ -30,7 +30,7 @@ Below is a potential way of representing each story without the full list.
 
 
 ### Organizer Stories
-| **ID**         | **Story**                                | **Risk Level** | **Story Points** | **Requirements** |
+| **ID**         | **Story**                                | **Risk Level** | **Story Points** | **Done for half-way checkpoint?** |
 |----------------|---------------------------------------------------------------|----------------|------------------|------------------|
 | US.02.01.01    | As an organizer, I want to create a new event and generate a unique promotional QR code that links to the event description and event poster in the app | High           | 21               |      yes            |
 | US.02.01.02    | As an organizer, I want to store hash data of the generated QR code in my database                     | High           | 21               |                  |
@@ -56,7 +56,7 @@ Below is a potential way of representing each story without the full list.
 
 
 ### Admin Stories
-| **ID**         | **Story**                                | **Risk Level** | **Story Points** | **Requirements** |
+| **ID**         | **Story**                                | **Risk Level** | **Story Points** | **Done for half-way checkpoint?** |
 |----------------|---------------------------------------------------------------|----------------|------------------|------------------|
 | US.03.01.01    | As an administrator, I want to be able to remove events                                               | Medium         | 2                |                  |
 | US.03.02.01    | As an administrator, I want to be able to remove profiles                                             | Low            | 5                |                  |
