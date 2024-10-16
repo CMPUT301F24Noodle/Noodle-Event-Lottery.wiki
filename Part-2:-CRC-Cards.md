@@ -1,5 +1,5 @@
 # Profile Classes
-### MyProfileActivity
+### _MyProfileActivity_
 | Responsibilities | Collaborators |
 | --- | --- |
 | - Display the users current profile information, and profile picture <br> - Provide option to edit or delete profile <br> Send updated information to ProfileController | - CreateProfileFragment <br> - EditProfileFragment <br> - UserProfile <br> - ProfileController |
