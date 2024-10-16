@@ -29,7 +29,7 @@ Scrum: is there anything we feel we need to change? anything that did not work w
 			- display/edit profile and their facility information (US.01.02.02) (US.01.02.01, US.01.07.01)
 
 
-	Jin and Apoorv
+	Jin and Apoorv:
 		- the menu that allows you to select one of these activities
 		- The views and XML files for all the activities
 
