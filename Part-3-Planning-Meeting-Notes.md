@@ -11,41 +11,43 @@
 	- skeleton code for the app and its base activities:
 		- Home (myEvents) activity
 			- display the events
-			- button to add/scan an event
+			- button to add/scan an event for (US.01.06.01)
 		- myHostedEvents activity
 			- display the users created events
 			- button to create an event
 		- my Profile activity
-			- display/edit profile information
+			- display/edit profile information (US.01.02.02)
 
 		- Admin activity
-		- myNotifications activity
+		- myNotifications activity (US.01.04.01, US.01.04.02)
 		- the menu that allows you to select one of these
 		- UML that reflects this design, which we will add to as we develop the app
 
 
-	- UserProfile class and its create fragment
-	- Facility class and its edit/create fragments 
-	- Event class and its edit/create fragments
-	- array adapters for user events, a users organized events, a users notifications, and their correspondonding views
+	- UserProfile class and its create fragment (US.01.02.01, US.01.07.01)
+	- Facility class and its edit/create fragments (US.02.01.03)
+	- Event class and its edit/create fragments (US.02.01.01, US.02.01.02, US.02.03.01)
+	- array adapters for user events, a users organized events, a users notifications, and their corresponding views
 	- database connectors and controllers
 
 ## Week 2
 	- home activity
-		- make the qr scanner work
-			- view/join event fragment
-		- make events selectable so the user can unjoin the event if they want
-			- or confirm/reject an invitation if chosen
+		- make the qr scanner work (US.01.06.01, US.01.06.02)
+			- view/join event fragment (US.01.01.01)
+		- make events selectable so the user can unjoin the event if they want (US.01.01.02)
+			- or confirm/reject an invitation if chosen (US.01.05.02, US.01.05.02)
 	- event class
 		- make the event controls that end the lotteries
 			- select winners after the lottery end date
-			- send notification to the winners and losers, which will give them the option to accept it
+			- select new winner if someone declines invitation (US.01.05.01, US.02.05.03)
+			- send notification to the winners and losers, which will give them the option to accept it (US.01.04.01, US.01.04.02)
 	- MyhostedEvents activity
 		- make the events selectable
-			- opens fragment to view the list of entrants, or edit the event, or view the list of winners
+			- opens fragment to view the list of entrants, or edit the event, or view the list of winners (US.02.02.01, US.02.06.03)
 	- admin activity
 		- none of this matters for the midway point, just make the activity a blank pages that says under construction, or have it not display at all
 
+- i dont know what user story US.02.05.02 means
 - Jin and Apoorv do you want to do alot of the UI still? 
 	- make alot of the XML files that will dictate the views for fragments, activities and array adapters?
 		- others can code the classes, and make it functional, then you can go in and make the UI pretty and balanced?
