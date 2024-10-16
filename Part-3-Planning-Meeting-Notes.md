@@ -30,7 +30,6 @@ Scrum: is there anything we feel we need to change? anything that did not work w
 
 
 	Jin and Apoorv
-		- myNotifications activity and its array adapter (US.01.04.01, US.01.04.02)
 		- the menu that allows you to select one of these activities
 		- The views and XML files for all the activities
 
@@ -39,7 +38,7 @@ Scrum: is there anything we feel we need to change? anything that did not work w
 		- UserProfile class 
 		- Facility class 
 		- Event class 
-		- notifications class
+		- notifications class, myNotifications activity and its array adapter (US.01.04.01, US.01.04.02)
 		- database connectors and controllers
 
 ## Week 2
