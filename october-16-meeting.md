@@ -6,7 +6,7 @@
 - push/pull from GitHub regularly
 - look at crystals teams GitHub for similar assignment
 
-#sprints/timeline goals
+# sprints/timeline goals
 	- skeleton code for the app and its base activities:
 		- Home (myEvents) activity
 			- display the events
