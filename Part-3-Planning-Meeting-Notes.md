@@ -11,7 +11,7 @@
 	- skeleton code for the app and its base activities:
 		- Home (myEvents) activity
 			- display the events
-			- button to add/scan an event for (US.01.06.01)
+			- button to add/scan an event 
 		- myHostedEvents activity
 			- display the users created events
 			- button to create an event
@@ -27,6 +27,7 @@
 	- UserProfile class and its create fragment (US.01.02.01, US.01.07.01)
 	- Facility class and its edit/create fragments (US.02.01.03)
 	- Event class and its edit/create fragments (US.02.01.01, US.02.01.02, US.02.03.01)
+	- notifications class
 	- array adapters for user events, a users organized events, a users notifications, and their corresponding views
 	- database connectors and controllers
 
