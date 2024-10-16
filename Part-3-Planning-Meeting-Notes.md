@@ -20,10 +20,11 @@ Scrum: is there anything we feel we need to change? anything that did not work w
 
 		- myHostedEvents activity: Nischay
 			- display the users created events, create the array adapter for the users hosted events
-			- button to create an event
+			- button to create an event and the event edit/create fragments (US.02.01.01, US.02.01.02, US.02.03.01)
 
-		- my Profile activity: Xavier
-			- display/edit profile and their facility information (US.01.02.02)
+		- my Profile activity: Xavier 
+			- facility edit/create fragments (US.02.01.03)
+			- display/edit profile and their facility information (US.01.02.02) (US.01.02.01, US.01.07.01)
 
 
 	Jin and Apoorv
@@ -33,9 +34,9 @@ Scrum: is there anything we feel we need to change? anything that did not work w
 
 
 	Erin:
-	- UserProfile class and its create fragment (US.01.02.01, US.01.07.01)
-	- Facility class and its edit/create fragments (US.02.01.03)
-	- Event class and its edit/create fragments (US.02.01.01, US.02.01.02, US.02.03.01)
+	- UserProfile class 
+	- Facility class 
+	- Event class 
 	- notifications class
 	- database connectors and controllers
 
