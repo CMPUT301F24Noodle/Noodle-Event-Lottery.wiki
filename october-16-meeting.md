@@ -16,15 +16,16 @@
 			- display the users created events
 			- button to create an event
 		- my Profile activity
-			- display profile information
+			- display/edit profile information
+
 		- Admin activity
+		- myNotifications activity
 		- the menu that allows you to select one of these
 
-	- UserProfile activity and its edit/create fragments should be done early
-	- Facility class and its edit/create fragments should be done early
-	- Event activity and its edit/create fragments should be done early
-	- MyNotifications activity and its array adapter
-	- array adapters for user events, a users organized events, and their views will need to be done early
+	- UserProfile class and its create fragment
+	- Facility class and its edit/create fragments 
+	- Event class and its edit/create fragments
+	- array adapters for user events, a users organized events, a users notifications, and their correspondonding views
 	- database connectors and controllers
 
 ## Week 2
