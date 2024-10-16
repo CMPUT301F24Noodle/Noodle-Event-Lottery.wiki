@@ -33,12 +33,12 @@ Scrum: is there anything we feel we need to change? anything that did not work w
 		- The views and XML files for all the activities
 
 
-	Erin:
-	- UserProfile class 
-	- Facility class 
-	- Event class 
-	- notifications class
-	- database connectors and controllers
+	Erin-Marie:
+		- UserProfile class 
+		- Facility class 
+		- Event class 
+		- notifications class
+		- database connectors and controllers
 
 ## Week 2
 	- home activity
