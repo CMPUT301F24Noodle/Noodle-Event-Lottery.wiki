@@ -10,15 +10,15 @@
 ## Week 1
 	- skeleton code for the app and its base activities:
 		- Home (myEvents) activity
-			- display the events
+			- display the events, create the array adapter for the users entered events
 			- button to add/scan an event 
 		- myHostedEvents activity
-			- display the users created events
+			- display the users created events, create the array adapter for the users hosted events
 			- button to create an event
 		- my Profile activity
 			- display/edit profile and their facility information (US.01.02.02)
 		- Admin activity
-		- myNotifications activity (US.01.04.01, US.01.04.02)
+		- myNotifications activity and its array adapter (US.01.04.01, US.01.04.02)
 		- the menu that allows you to select one of these
 		- UML that reflects this design, which we will add to as we develop the app
 
@@ -27,7 +27,6 @@
 	- Facility class and its edit/create fragments (US.02.01.03)
 	- Event class and its edit/create fragments (US.02.01.01, US.02.01.02, US.02.03.01)
 	- notifications class
-	- array adapters for user events, a users organized events, a users notifications, and their corresponding views
 	- database connectors and controllers
 
 ## Week 2
