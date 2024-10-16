@@ -21,6 +21,8 @@
 		- Admin activity
 		- myNotifications activity
 		- the menu that allows you to select one of these
+		- UML that reflects this design, which we will add to as we develop the app
+
 
 	- UserProfile class and its create fragment
 	- Facility class and its edit/create fragments 
