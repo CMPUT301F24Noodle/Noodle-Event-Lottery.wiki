@@ -1,4 +1,5 @@
-- Scrum: is there anything we feel we need to change? anything that did not work within our team during project part 2? anything we want to do for project part 3?
+Scrum: is there anything we feel we need to change? anything that did not work within our team during project part 2? anything we want to do for project part 3?
+- Wednesday regular meeting from 4:00-5:00 each week, in person ideally. lab session after next week will become regular meeting time. 
 
 # For part 3, make sure:
 - Javadoc documentation and espresso tests for all code you write
@@ -6,19 +7,27 @@
 - push/pull from GitHub regularly
 - look at crystals teams GitHub for similar assignment
 
+
+
+
 # sprints/timeline goals
 ## Week 1
 	- skeleton code for the app and its base activities:
+
 		- Home (myEvents) activity
 			- display the events, create the array adapter for the users entered events
 			- button to add/scan an event 
+
 		- myHostedEvents activity
 			- display the users created events, create the array adapter for the users hosted events
 			- button to create an event
+
 		- my Profile activity
 			- display/edit profile and their facility information (US.01.02.02)
+
 		- Admin activity
 		- myNotifications activity and its array adapter (US.01.04.01, US.01.04.02)
+
 		- the menu that allows you to select one of these
 		- UML that reflects this design, which we will add to as we develop the app
 
@@ -27,6 +36,7 @@
 	- Facility class and its edit/create fragments (US.02.01.03)
 	- Event class and its edit/create fragments (US.02.01.01, US.02.01.02, US.02.03.01)
 	- notifications class
+
 	- database connectors and controllers
 
 ## Week 2
