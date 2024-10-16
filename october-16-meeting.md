@@ -1,12 +1,12 @@
 - Scrum: is there anything we feel we need to change? anything that did not work within our team during project part 2? anything we want to do for project part 3?
 
-For part 3, make sure:
+#For part 3, make sure:
 - Javadoc documentation and espresso tests for all code you write
 	- documentation should include author for all classes and methods, and whether it is complete/functional or not, denote any bugs that are present
 - push/pull from GitHub regularly
 - look at crystals teams GitHub for similar assignment
 
-- sprints/timeline goals
+#sprints/timeline goals
 	- skeleton code for the app and its base activities:
 		- Home (myEvents) activity
 			- display the events
@@ -26,7 +26,7 @@ For part 3, make sure:
 	- array adapters for user events, a users organized events, and their views will need to be done early
 	- database connectors and controllers
 
-- Then after that
+## Then after that
 	- home activity
 		- make the qr scanner work
 			- view/join event fragment
