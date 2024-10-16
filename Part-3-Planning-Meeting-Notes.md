@@ -12,17 +12,19 @@ Scrum: is there anything we feel we need to change? anything that did not work w
 
 # sprints/timeline goals
 ## Week 1
-	- skeleton code for the app and its base activities:
 
-		- Home (myEvents) activity: Sam
+	Sam:
+		- Home (myEvents) activity:
 			- display the events, create the array adapter for the users entered events
 			- button to add/scan an event 
 
-		- myHostedEvents activity: Nischay
+	Nischay:
+		- myHostedEvents activity: 
 			- display the users created events, create the array adapter for the users hosted events
 			- button to create an event and the event edit/create fragments (US.02.01.01, US.02.01.02, US.02.03.01)
 
-		- my Profile activity: Xavier 
+	Xavier:
+		- my Profile activity: 
 			- facility edit/create fragments (US.02.01.03)
 			- display/edit profile and their facility information (US.01.02.02) (US.01.02.01, US.01.07.01)
 
