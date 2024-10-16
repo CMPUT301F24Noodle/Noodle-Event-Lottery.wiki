@@ -25,13 +25,14 @@ Scrum: is there anything we feel we need to change? anything that did not work w
 		- my Profile activity: Xavier
 			- display/edit profile and their facility information (US.01.02.02)
 
-		
-Jin and Apoorv
+
+	Jin and Apoorv
 		- myNotifications activity and its array adapter (US.01.04.01, US.01.04.02)
 		- the menu that allows you to select one of these activities
 		- The views and XML files for all the activities
 
-Erin:
+
+	Erin:
 	- UserProfile class and its create fragment (US.01.02.01, US.01.07.01)
 	- Facility class and its edit/create fragments (US.02.01.03)
 	- Event class and its edit/create fragments (US.02.01.01, US.02.01.02, US.02.03.01)
