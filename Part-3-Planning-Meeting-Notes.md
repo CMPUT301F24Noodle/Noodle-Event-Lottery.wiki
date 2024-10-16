@@ -17,7 +17,6 @@
 			- button to create an event
 		- my Profile activity
 			- display/edit profile information (US.01.02.02)
-
 		- Admin activity
 		- myNotifications activity (US.01.04.01, US.01.04.02)
 		- the menu that allows you to select one of these
