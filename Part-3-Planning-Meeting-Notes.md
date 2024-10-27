@@ -49,7 +49,7 @@ Scrum: is there anything we feel we need to change? anything that did not work w
 > - event create qr code method that makes the qr code and id 
 > - QR Code stored as an image?
 > - QR code data will be the Event ID, which we can use to fetch the event from Firebase
-> - EventDB will have method, called setQRCode(Image QRcode, String eventID) which will add it to db
+> - EventDB will have method, called setQRCode(String qrCode, String eventID) which will add it to db?
 
 - Add profile activity to nav bar, so Xavier can test UserProfile
 
@@ -60,9 +60,6 @@ Scrum: is there anything we feel we need to change? anything that did not work w
 > 	- make events selectable so the user can unjoin the event if they want (US.01.01.02)
 > 		- or confirm/reject an invitation if chosen (US.01.05.02, US.01.05.02)
 
-
-
-
 - Nischay
 > - MyhostedEvents activity
 > 	- make the events selectable
@@ -71,16 +68,17 @@ Scrum: is there anything we feel we need to change? anything that did not work w
 - admin activity
 	- none of this matters for the midway point, just make the activity a blank pages that says under construction, or have it not display at all
 
-- i don't know what user story US.02.05.02 means
+- Jin and Apoorv just continue with the UI elements 
 
-- comment your code!
+- thouroughly comment your code! 
 
 ##Week 3 
 - we need Ui tests for all activities
 
 - event class
-
 	- make the event controls that end the lotteries
-		- select winners after the lottery end date
+		- select winners after the lottery end date - US.02.05.02
 		- select new winner if someone declines invitation (US.01.05.01, US.02.05.03)
 		- send notification to the winners and losers, which will give them the option to accept it (US.01.04.01, US.01.04.02)
+
+- Unit testing
