@@ -13,33 +13,33 @@ Scrum: is there anything we feel we need to change? anything that did not work w
 # sprints/timeline goals
 ## Week 1
 
-	Sam:
-		- Home (myEvents) activity:
-			- display the events, create the array adapter for the users entered events
-			- button to add/scan an event 
+Sam:
+> - Home (myEvents) activity:
+> 	- display the events, create the array adapter for the users entered events
+> 	- button to add/scan an event 
 
-	Nischay:
-		- myHostedEvents activity: 
-			- display the users created events, create the array adapter for the users hosted events
-			- button to create an event and the event edit/create fragments (US.02.01.01, US.02.01.02, US.02.03.01)
+Nischay:
+> - myHostedEvents activity: 
+> 	- display the users created events, create the array adapter for the users hosted events
+> 	- button to create an event and the event edit/create fragments (US.02.01.01, US.02.01.02, US.02.03.01)
 
-	Xavier:
-		- my Profile activity: 
-			- facility edit/create fragments (US.02.01.03)
-			- display/edit profile and their facility information (US.01.02.02) (US.01.02.01, US.01.07.01)
-
-
-	Jin and Apoorv:
-		- the menu that allows you to select one of these activities
-		- The views and XML files for all the activities
+Xavier:
+> - my Profile activity: 
+> 	- facility edit/create fragments (US.02.01.03)
+> 	- display/edit profile and their facility information (US.01.02.02) (US.01.02.01, US.01.07.01)
 
 
-	Erin-Marie:
-		- UserProfile class 
-		- Facility class 
-		- Event class 
-		- notifications class, myNotifications activity and its array adapter (US.01.04.01, US.01.04.02)
-		- database connectors and controllers
+Jin and Apoorv:
+> - the menu that allows you to select one of these activities
+> - The views and XML files for all the activities
+
+
+Erin-Marie:
+> - UserProfile class 
+> - Facility class 
+> - Event class 
+> - notifications class, myNotifications activity and its array adapter (US.01.04.01, US.01.04.02)
+> - database connectors and controllers
 
 ## Week 2
 - Erin-Marie - FireBase integration for events, facilities, and users
@@ -72,7 +72,7 @@ Scrum: is there anything we feel we need to change? anything that did not work w
 
 - thouroughly comment your code! 
 
-##Week 3 
+## Week 3 
 - we need Ui tests for all activities
 
 - event class
