@@ -43,23 +43,20 @@ Scrum: is there anything we feel we need to change? anything that did not work w
 
 ## Week 2
 - FireBase integration
-	- home activity
-		- make the qr scanner work (US.01.06.01, US.01.06.02)
-			- view/join event fragment (US.01.01.01)
-		- make events selectable so the user can unjoin the event if they want (US.01.01.02)
-			- or confirm/reject an invitation if chosen (US.01.05.02, US.01.05.02)
-	- event class
-		- make the event controls that end the lotteries
-			- select winners after the lottery end date
-			- select new winner if someone declines invitation (US.01.05.01, US.02.05.03)
-			- send notification to the winners and losers, which will give them the option to accept it (US.01.04.01, US.01.04.02)
-	- MyhostedEvents activity
-		- make the events selectable
-			- opens fragment to view the list of entrants, or edit the event, or view the list of winners (US.02.02.01, US.02.06.03)
-	- admin activity
-		- none of this matters for the midway point, just make the activity a blank pages that says under construction, or have it not display at all
+- home activity
+	- make the qr scanner work (US.01.06.01, US.01.06.02)
+		- view/join event fragment (US.01.01.01)
+	- make events selectable so the user can unjoin the event if they want (US.01.01.02)
+		- or confirm/reject an invitation if chosen (US.01.05.02, US.01.05.02)
+- event class
+	- make the event controls that end the lotteries
+		- select winners after the lottery end date
+		- select new winner if someone declines invitation (US.01.05.01, US.02.05.03)
+		- send notification to the winners and losers, which will give them the option to accept it (US.01.04.01, US.01.04.02)
+- MyhostedEvents activity
+	- make the events selectable
+		- opens fragment to view the list of entrants, or edit the event, or view the list of winners (US.02.02.01, US.02.06.03)
+- admin activity
+	- none of this matters for the midway point, just make the activity a blank pages that says under construction, or have it not display at all
 
 - i dont know what user story US.02.05.02 means
-- Jin and Apoorv do you want to do alot of the UI still? 
-	- make alot of the XML files that will dictate the views for fragments, activities and array adapters?
-		- others can code the classes, and make it functional, then you can go in and make the UI pretty and balanced?
