@@ -42,6 +42,7 @@ Scrum: is there anything we feel we need to change? anything that did not work w
 		- database connectors and controllers
 
 ## Week 2
+- FireBase integration
 	- home activity
 		- make the qr scanner work (US.01.06.01, US.01.06.02)
 			- view/join event fragment (US.01.01.01)
