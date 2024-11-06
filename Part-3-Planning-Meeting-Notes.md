@@ -74,6 +74,7 @@ Erin-Marie:
 - Write UI tests for all activities, at least one espresso test per UserStory 
 
 - UML for all classes, each member will add the UML for the classes they were responsible for
+> UML needs to be uploaded to gitHub wiki has a png once complete
 
 - Adding the Relative Quality
 > - having the Facility have a picture that the owner can upload or edit
