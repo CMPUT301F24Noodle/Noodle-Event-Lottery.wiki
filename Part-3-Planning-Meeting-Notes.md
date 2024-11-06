@@ -83,6 +83,8 @@ Erin-Marie:
 > - should have the author of the class/method
 > - should have explanations for what a method does, its parameters and returns, and any problems it has
 
+- Mark any completed UserStories off in the github Issues page
+
 - Jin and Apoorv:
 > - updating the storyboard and UI diagrams to reflect any changes
 
