@@ -6,7 +6,7 @@ Scrum: is there anything we feel we need to change? anything that did not work w
 	- documentation should include author for all classes and methods, and whether it is complete/functional or not, denote any bugs that are present
 - push/pull from GitHub regularly
 - look at crystals teams GitHub for similar assignment
-
+- We have addressed the feedback from part 2
 
 
 
