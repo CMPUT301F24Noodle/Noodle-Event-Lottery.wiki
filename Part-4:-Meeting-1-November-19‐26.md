@@ -12,11 +12,11 @@ Xavier
 - Generating a users profile picture for them
 
 Nishchay
-- 
-
-Jin
-- Continue on Geolocation Activity and Fragment
-
-Apoorv
 - Admin fragment, array adapters for viewing all events, all users and all pictures
+
+Jin and Apoorv
+- Continue on Geolocation Activity/Fragment
+- Figure out how to change the font on menu headers and the color of the options button
+- Edit the Organize-Manage-Event layout to have 4 list views and add a remove button.
+- Make a linear popup for deleting text. (Admin View)
 
