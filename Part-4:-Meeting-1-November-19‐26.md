@@ -1,5 +1,6 @@
 Erin-Marie
 - Sending notifications to the device itself
+- Methods for deleting a facility, an event, or a user
 - Fix the accept/decline invitation
 
 Sam
@@ -12,7 +13,9 @@ Xavier
 - Generating a users profile picture for them
 
 Nishchay
-- Admin fragment, array adapters for viewing all events, all users and all pictures
+- Admin fragment, array adapters for viewing all events, all users, all facilities, and all pictures within the fragment
+- Functionality within each array that allows an event, user, facility or picture to be selected and deleted from the database
+> - Erin is writing methods for facilityDB.deleteFacility(facility), eventDB.deleteEvent(event), and userDB.deleteUser(uuid), so you do not have to write those methods, just use them
 
 Jin
 - Continue on Geolocation Activity/Fragment
