@@ -6,7 +6,6 @@ Erin-Marie
 > - will complete US 01.04.03
 - Methods for deleting a facility, an event, or a user
 > - will be used by Admin for US 03.07.01 (facilities), 03.01.01 (events), 03.02.01 (profiles)
-- Fix the accept/decline invitation
 - Start working on methods for automatically ending an event
 > - priority for next week
 
@@ -16,6 +15,7 @@ Sam
 - QR hash data storage
 - Implement method for user to leave a waiting list they have joined
 > - 01.01.02
+- Fix the accept/decline invitation
 
 Xavier
 - Make uploading images for profile and poster work
