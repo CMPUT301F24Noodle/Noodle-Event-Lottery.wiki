@@ -7,6 +7,8 @@ Erin-Marie
 - Methods for deleting a facility, an event, or a user
 > - will be used by Admin for US 03.07.01 (facilities), 03.01.01 (events), 03.02.01 (profiles)
 - Fix the accept/decline invitation
+- Start working on methods for automatically ending an event
+> - priority for next week
 
 Sam
 - Finish the QR Scanner functionality
