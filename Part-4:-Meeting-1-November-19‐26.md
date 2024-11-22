@@ -13,6 +13,7 @@ Sam
 > - US 02.02.01, 02.01.02, 01.06.01, 01.06.02
 - QR hash data storage
 - Implement method for user to leave a waiting list they have joined
+> - 01.01.02
 
 Xavier
 - Make uploading images for profile and poster work
