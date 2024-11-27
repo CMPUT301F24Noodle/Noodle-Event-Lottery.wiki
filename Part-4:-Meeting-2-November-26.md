@@ -14,11 +14,11 @@
 > - does that mean we need a better one? yes
 
 # Demonstration Plan:
-- We need to add some users and populate them with events and notifications
+> - We need to add some users and populate them with events and notifications
 1. Show editing your profile, change your name. Make a facility
 2. Organize an event
 3. View manage event, and manually end the event. 
-- have an event they already organized that they can manage and call end event on
+> - have an event they already organized that they can manage and call end event on
 4. View the users notifications, have one say that they have an event invitation
 5. Go to their entered events tab, and have them accept an event
 
