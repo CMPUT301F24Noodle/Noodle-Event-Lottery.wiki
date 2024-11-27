@@ -24,7 +24,7 @@ Xavier
 > - Finishing responsibilities from last week
 
 Nishchay
-> -Finishing responsibilities from last week
+> - Finishing responsibilities from last week
 
 Jin
 > - Polishing geolocation fragment and writing tests
@@ -34,4 +34,4 @@ Apoorv
 > - I have no idea
 
 Jin and Apoorv
-> Ensuring all the UI diagrams and storyboard match the actual app
+> - Ensuring all the UI diagrams and storyboard match the actual app
