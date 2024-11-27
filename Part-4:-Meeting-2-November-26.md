@@ -1,9 +1,17 @@
-Dream: everyone finishes their tasks by Saturday night :)
+Housekeeping:
+- Dream: everyone finishes their tasks by Saturday night :)
+- Everyone needs to add anything they've wrote to the UML, mark off their completed user stories, and write tests.
+- If you encounter any bugs, add them to the Issues tab so we don't forget about them, and we can address them before Monday.
+- Planning our part 4 demo?
 
-Everyone needs to add anything they've wrote to the UML, mark off their completed user stories, and write tests.
-
-If you encounter any bugs, add them to the Issues tab so we don't forget about them, and we can address them before Monday.
-
+Addressing Part 3 Feedback:
+- Documentation: our javadoc would not generate, we need to figure out how to fix that
+- OO Design: missed EditEventFragment, DisplayQRCodeFragment, MyEventsFragment, ViewEventActivity
+> We will add these to the UML
+- Backlog: The backlog is up-to-date but does not show which user stories are completed at this checkpoint.
+> Have now marked off the User Stories that are complete, and on Monday we will ensure that we have marked all User Stories as completed
+- Relative Quality: About average relative quality, creativity, and innovation.
+> does that mean we need a better one?
 
 Erin-Marie
 > - Make the methods that will automatically end the event when the lottery date passes
