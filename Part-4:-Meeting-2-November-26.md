@@ -11,7 +11,7 @@
 - Backlog: The backlog is up-to-date but does not show which user stories are completed at this checkpoint.
 > - Have now marked off the User Stories that are complete, and on Monday we will ensure that we have marked all User Stories as completed
 - Relative Quality: About average relative quality, creativity, and innovation.
-> - does that mean we need a better one?
+> - does that mean we need a better one? yes
 
 ## Final Sprint Plan
 Erin-Marie
