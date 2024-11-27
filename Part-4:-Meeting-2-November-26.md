@@ -16,6 +16,7 @@
 ## Final Sprint Plan
 Erin-Marie
 > - Make the methods that will automatically end the event when the lottery date passes
+>> - or once the waiting list is full, or the organizer chooses to manually end it
 >> - 02.05.02
 > - Make methods for drawing a replacement entrant, and for the organizer cancelling a user that hasn't accepted their invitation yet
 >> - 01.05.01, 02.06.04, 
