@@ -1,5 +1,5 @@
 # Housekeeping:
-- Dream: everyone finishes their tasks by Saturday night :)
+- Dream: everyone finishes their tasks by Saturday night :) then we can set up the db to be ready for the demo
 - Everyone needs to add anything they've wrote to the UML, mark off their completed user stories, and write tests.
 - If you encounter any bugs, add them to the Issues tab so we don't forget about them, and we can address them before Monday.
 - Planning our part 4 demo?
