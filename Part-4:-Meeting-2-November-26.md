@@ -1,10 +1,10 @@
-#Housekeeping:
+# Housekeeping:
 - Dream: everyone finishes their tasks by Saturday night :)
 - Everyone needs to add anything they've wrote to the UML, mark off their completed user stories, and write tests.
 - If you encounter any bugs, add them to the Issues tab so we don't forget about them, and we can address them before Monday.
 - Planning our part 4 demo?
 
-#Addressing Part 3 Feedback:
+# Addressing Part 3 Feedback:
 - Documentation: our javadoc would not generate, we need to figure out how to fix that
 - OO Design: missed EditEventFragment, DisplayQRCodeFragment, MyEventsFragment, ViewEventActivity
 > We will add these to the UML
@@ -13,7 +13,7 @@
 - Relative Quality: About average relative quality, creativity, and innovation.
 > does that mean we need a better one?
 
-##Final Sprint Plan
+## Final Sprint Plan
 Erin-Marie
 > - Make the methods that will automatically end the event when the lottery date passes
 >> 02.05.02
