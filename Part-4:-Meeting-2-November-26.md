@@ -7,23 +7,23 @@
 # Addressing Part 3 Feedback:
 - Documentation: our javadoc would not generate, we need to figure out how to fix that
 - OO Design: missed EditEventFragment, DisplayQRCodeFragment, MyEventsFragment, ViewEventActivity
-> We will add these to the UML
+> - We will add these to the UML
 - Backlog: The backlog is up-to-date but does not show which user stories are completed at this checkpoint.
-> Have now marked off the User Stories that are complete, and on Monday we will ensure that we have marked all User Stories as completed
+> - Have now marked off the User Stories that are complete, and on Monday we will ensure that we have marked all User Stories as completed
 - Relative Quality: About average relative quality, creativity, and innovation.
-> does that mean we need a better one?
+> - does that mean we need a better one?
 
 ## Final Sprint Plan
 Erin-Marie
 > - Make the methods that will automatically end the event when the lottery date passes
->> 02.05.02
+>> - 02.05.02
 > - Make methods for drawing a replacement entrant, and for the organizer cancelling a user that hasn't accepted their invitation yet
->> 01.05.01, 02.06.04, 
+>> - 01.05.01, 02.06.04, 
 
 > - Finish fixing the Manage Event page to display the ListViews
->> 02.06.01, 02.06.02
->> and sending notifications to anyone in those lists
->>> 02.07.03, 
+>> - 02.06.01, 02.06.02
+>> - and sending notifications to anyone in those lists
+>>> - 02.07.03, 
 
 
 Sam
