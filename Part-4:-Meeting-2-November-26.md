@@ -54,7 +54,7 @@ Jin
 >> 02.02.02
 
 Apoorv
-> - I have no idea
+> - Relative Quality / Metrics page
 
 Jin and Apoorv
 > - Ensuring all the UI diagrams and storyboard match the actual app
