@@ -1,1 +1,3 @@
-https://app.diagrams.net/#G1Waj7MQu8I_KMgBk1MizlSku2nVQtI_7c#%7B%22pageId%22%3A%22e1HpAJ57rBK9IhumkN8H%22%7D
+![Part4UML drawio](https://github.com/user-attachments/assets/b16f2252-a610-429a-9d92-1b5904edfb87)
+
+You must locally save the photo to view at full resolution
